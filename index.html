@@ -3,347 +3,435 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Nettech Fiber Internet - Installation Services</title>
+    <title>Nettech Fiber Internet - Mabilis at Maaasahan</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700;800&display=swap" rel="stylesheet">
     <style>
-        /* Reset & Base Styles */
+        /* Base & Reset Styles */
         * {
             margin: 0;
             padding: 0;
             box-sizing: border-box;
-            font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+            font-family: 'Poppins', sans-serif;
+            scroll-behavior: smooth;
         }
         body {
-            background-color: #f4f7f6;
-            color: #333;
+            background-color: #f8fafc;
+            color: #1e293b;
             line-height: 1.6;
         }
 
-        /* Top Bar */
+        /* Top Announcement Bar */
         .top-bar {
-            background-color: #06172e;
-            color: #fff;
+            background: linear-gradient(90deg, #0284c7, #0369a1);
+            color: #ffffff;
             padding: 8px 5%;
-            font-size: 0.9rem;
+            font-size: 0.85rem;
             display: flex;
             justify-content: space-between;
             align-items: center;
             flex-wrap: wrap;
-            gap: 10px;
         }
         .top-bar a {
-            color: #00d4ff;
+            color: #7dd3fc;
             text-decoration: none;
+            font-weight: 600;
         }
 
         /* Header & Navigation */
         header {
-            background-color: #0b2545;
-            color: #fff;
-            padding: 1rem 5%;
+            background-color: #ffffff;
+            padding: 15px 5%;
             display: flex;
             justify-content: space-between;
             align-items: center;
             position: sticky;
             top: 0;
             z-index: 1000;
-            box-shadow: 0 2px 10px rgba(0,0,0,0.2);
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05);
         }
-        .logo {
-            font-size: 1.6rem;
-            font-weight: bold;
-            color: #00d4ff;
+        .logo-container {
             display: flex;
             align-items: center;
-            gap: 8px;
+            gap: 12px;
+        }
+        .logo-text {
+            font-size: 1.5rem;
+            font-weight: 800;
+            color: #0284c7;
+            letter-spacing: -0.5px;
+        }
+        .logo-text span {
+            color: #0f172a;
         }
         nav a {
-            color: #fff;
+            color: #334155;
             text-decoration: none;
-            margin-left: 20px;
-            font-weight: 500;
-            transition: 0.3s;
+            margin-left: 25px;
+            font-weight: 600;
+            font-size: 0.95rem;
+            transition: color 0.3s;
         }
         nav a:hover {
-            color: #00d4ff;
+            color: #0284c7;
         }
 
         /* Hero Section */
         .hero {
-            background: linear-gradient(rgba(11, 37, 69, 0.85), rgba(11, 37, 69, 0.85)), url('https://images.unsplash.com/photo-1544717305-2782549b5136?auto=format&fit=crop&w=1350&q=80') center/cover;
-            color: #fff;
-            text-align: center;
-            padding: 90px 20px;
+            background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%);
+            color: #ffffff;
+            padding: 80px 5%;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            gap: 40px;
+        }
+        .hero-content {
+            flex: 1;
+            min-width: 300px;
+        }
+        .hero-badge {
+            background: rgba(2, 132, 199, 0.2);
+            color: #38bdf8;
+            padding: 6px 16px;
+            border-radius: 20px;
+            font-size: 0.85rem;
+            font-weight: 600;
+            display: inline-block;
+            margin-bottom: 15px;
+            border: 1px solid rgba(56, 189, 248, 0.3);
         }
         .hero h1 {
-            font-size: 2.8rem;
-            margin-bottom: 15px;
-            font-weight: 700;
+            font-size: 3rem;
+            line-height: 1.2;
+            margin-bottom: 20px;
+            font-weight: 800;
+        }
+        .hero h1 span {
+            color: #38bdf8;
         }
         .hero p {
-            font-size: 1.2rem;
+            font-size: 1.1rem;
+            color: #94a3b8;
             margin-bottom: 30px;
-            max-width: 600px;
-            margin-left: auto;
-            margin-right: auto;
         }
         .hero-btns {
             display: flex;
-            justify-content: center;
             gap: 15px;
             flex-wrap: wrap;
         }
         .btn {
-            padding: 12px 28px;
+            padding: 14px 32px;
             text-decoration: none;
-            font-weight: bold;
-            border-radius: 30px;
+            font-weight: 700;
+            border-radius: 50px;
             font-size: 1rem;
-            transition: 0.3s;
+            transition: all 0.3s ease;
             display: inline-block;
+            text-align: center;
         }
         .btn-primary {
-            background-color: #00d4ff;
-            color: #0b2545;
+            background-color: #0284c7;
+            color: #ffffff;
+            box-shadow: 0 10px 25px rgba(2, 132, 199, 0.4);
         }
         .btn-primary:hover {
-            background-color: #fff;
-            transform: translateY(-2px);
+            background-color: #0369a1;
+            transform: translateY(-3px);
         }
         .btn-secondary {
-            background-color: #25d366;
-            color: #fff;
+            background-color: #22c55e;
+            color: #ffffff;
+            box-shadow: 0 10px 25px rgba(34, 197, 94, 0.3);
         }
         .btn-secondary:hover {
-            background-color: #1eb855;
-            transform: translateY(-2px);
+            background-color: #16a34a;
+            transform: translateY(-3px);
+        }
+        .hero-image {
+            flex: 1;
+            min-width: 300px;
+            text-align: center;
+        }
+        .hero-image img {
+            max-width: 100%;
+            border-radius: 20px;
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.4);
+            border: 4px solid rgba(255, 255, 255, 0.1);
         }
 
         /* Plans Section */
         .plans-section {
-            padding: 70px 5%;
+            padding: 90px 5%;
             text-align: center;
         }
         .section-title {
-            font-size: 2.2rem;
+            font-size: 2.3rem;
+            font-weight: 800;
+            color: #0f172a;
             margin-bottom: 10px;
-            color: #0b2545;
         }
         .section-subtitle {
-            color: #666;
-            margin-bottom: 40px;
+            color: #64748b;
+            margin-bottom: 50px;
+            font-size: 1.05rem;
         }
         .plans-container {
             display: flex;
             justify-content: center;
-            gap: 25px;
+            gap: 30px;
             flex-wrap: wrap;
+            align-items: stretch;
         }
         .plan-card {
-            background: #fff;
-            border-radius: 12px;
-            box-shadow: 0 5px 20px rgba(0,0,0,0.08);
-            padding: 35px 25px;
-            width: 300px;
-            border-top: 6px solid #00d4ff;
-            transition: transform 0.3s, box-shadow 0.3s;
+            background: #ffffff;
+            border-radius: 20px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
+            padding: 40px 30px;
+            width: 320px;
+            border: 2px solid #f1f5f9;
+            transition: all 0.3s ease;
             position: relative;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
         }
         .plan-card:hover {
-            transform: translateY(-8px);
-            box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+            transform: translateY(-10px);
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.1);
+            border-color: #38bdf8;
         }
         .plan-card.popular {
-            border-top-color: #134074;
+            border: 2px solid #0284c7;
+            transform: scale(1.03);
         }
-        .plan-card.gold {
-            border-top-color: #ffb703;
+        .plan-card.popular:hover {
+            transform: scale(1.03) translateY(-10px);
+        }
+        .popular-badge {
+            position: absolute;
+            top: -15px;
+            left: 50%;
+            transform: translateX(-50%);
+            background: #0284c7;
+            color: #ffffff;
+            padding: 5px 20px;
+            border-radius: 20px;
+            font-size: 0.8rem;
+            font-weight: 700;
+            letter-spacing: 1px;
+            text-transform: uppercase;
         }
         .plan-name {
-            font-size: 1.5rem;
-            font-weight: bold;
-            color: #0b2545;
+            font-size: 1.3rem;
+            font-weight: 700;
+            color: #64748b;
         }
         .plan-speed {
-            font-size: 2.5rem;
-            color: #00d4ff;
+            font-size: 3rem;
+            color: #0f172a;
             font-weight: 800;
             margin: 15px 0 5px 0;
+            line-height: 1;
         }
-        .plan-card.popular .plan-speed { color: #134074; }
-        .plan-card.gold .plan-speed { color: #d4a373; }
-        
+        .plan-speed span {
+            font-size: 1.2rem;
+            color: #0284c7;
+        }
         .plan-price {
-            font-size: 1.4rem;
-            color: #333;
-            font-weight: 600;
-            margin-bottom: 20px;
+            font-size: 1.6rem;
+            color: #0284c7;
+            font-weight: 800;
+            margin-bottom: 25px;
+        }
+        .plan-price small {
+            font-size: 0.9rem;
+            color: #94a3b8;
+            font-weight: 400;
         }
         .plan-features {
             list-style: none;
             text-align: left;
-            margin-bottom: 30px;
+            margin-bottom: 35px;
             font-size: 0.95rem;
+            color: #475569;
         }
         .plan-features li {
             margin-bottom: 12px;
             display: flex;
             align-items: center;
-            gap: 8px;
+            gap: 10px;
         }
 
         /* Contact Section */
         .contact-section {
-            background-color: #0b2545;
-            color: #fff;
-            padding: 60px 5%;
+            background-color: #0f172a;
+            color: #ffffff;
+            padding: 80px 5%;
             text-align: center;
+            border-radius: 30px;
+            margin: 0 5% 80px 5%;
         }
         .contact-cards {
             display: flex;
             justify-content: center;
-            gap: 30px;
+            gap: 25px;
             flex-wrap: wrap;
-            margin-top: 30px;
+            margin-top: 40px;
         }
         .contact-card {
-            background: rgba(255, 255, 255, 0.08);
-            padding: 25px;
-            border-radius: 10px;
+            background: rgba(255, 255, 255, 0.05);
+            padding: 30px;
+            border-radius: 15px;
             width: 280px;
-            text-align: center;
             border: 1px solid rgba(255, 255, 255, 0.1);
+            transition: 0.3s;
+        }
+        .contact-card:hover {
+            background: rgba(255, 255, 255, 0.1);
         }
         .contact-card h3 {
-            color: #00d4ff;
+            color: #38bdf8;
             margin-bottom: 10px;
+            font-size: 1.2rem;
         }
         .contact-card a {
-            color: #fff;
+            color: #ffffff;
             text-decoration: none;
-            font-weight: 500;
-        }
-        .contact-card a:hover {
-            text-decoration: underline;
-            color: #00d4ff;
+            font-weight: 600;
+            word-break: break-all;
         }
 
         /* Footer */
         footer {
-            background-color: #06172e;
-            color: #aaa;
+            background-color: #020617;
+            color: #64748b;
             text-align: center;
-            padding: 20px;
+            padding: 25px;
             font-size: 0.9rem;
         }
 
-        /* Mobile Responsive */
-        @media (max-width: 600px) {
-            .hero h1 { font-size: 2rem; }
-            .top-bar { text-align: center; justify-content: center; }
-            nav { display: none; } /* Simplified for single landing page */
+        /* Responsive Mobile Layout */
+        @media (max-width: 768px) {
+            .hero h1 { font-size: 2.2rem; }
+            .hero { text-align: center; }
+            .hero-btns { justify-content: center; }
+            nav { display: none; }
+            .plan-card.popular { transform: scale(1); }
+            .plan-card.popular:hover { transform: translateY(-10px); }
+            .contact-section { margin: 0 0 50px 0; border-radius: 0; }
         }
     </style>
 </head>
 <body>
 
     <div class="top-bar">
-        <div>📍 Fast & Reliable Fiber Internet Installation</div>
-        <div>📞 Tawag o Text: <a href="tel:09385828561">09385828561</a></div>
+        <div>⚡ High-Speed Unli Fiber Internet Installation</div>
+        <div>📞 Tawag o Text: <a href="tel:09385828561">0938 582 8561</a></div>
     </div>
 
     <header>
-        <div class="logo">⚡ NETTECH FIBER</div>
+        <div class="logo-container">
+            <div class="logo-text">NETTECH <span>FIBER</span></div>
+        </div>
         <nav>
             <a href="#home">Home</a>
-            <a href="#plans">Mga Promo</a>
+            <a href="#plans">Mga Plan & Promo</a>
             <a href="#contact">Contact Us</a>
         </nav>
     </header>
 
     <section class="hero" id="home">
-        <h1>Nettech Fiber Internet Installation</h1>
-        <p>Mabilis, maaasahan, at abot-kayang Unli-Fiber Internet para sa inyong tahanan at negosyo!</p>
-        <div class="hero-btns">
-            <a href="https://www.facebook.com/Nettechinternet/" target="_blank" class="btn btn-primary">Mag-Apply sa Facebook</a>
-            <a href="tel:09385828561" class="btn btn-secondary">📞 Tumawag Agad</a>
+        <div class="hero-content">
+            <span class="hero-badge">🚀 Mabilis at Maaasahan</span>
+            <h1>Walang Lag na Koneksyon Para sa <span>Buong Pamilya</span></h1>
+            <p>Mag-enjoy sa tuluy-tuloy na streaming, gaming, online schooling, at work-from-home gamit ang Nettech Fiber Internet!</p>
+            <div class="hero-btns">
+                <a href="https://www.facebook.com/Nettechinternet/" target="_blank" class="btn btn-primary">Mag-Apply sa Facebook</a>
+                <a href="tel:09385828561" class="btn btn-secondary">📞 Tumawag Agad</a>
+            </div>
         </div>
     </section>
 
     <section class="plans-section" id="plans">
-        <h2 class="section-title">Mga Promo at Plan</h2>
-        <p class="section-subtitle">Pumili ng tamang bilis na swak sa iyong pangangailangan at badyet.</p>
+        <h2 class="section-title">Pumili ng Plan na Swak sa Inyo</h2>
+        <p class="section-subtitle">Abot-kayang presyo, walang data capping, at mabilis na installation!</p>
         
         <div class="plans-container">
             
             <div class="plan-card">
-                <div class="plan-name">BRONZE PLAN</div>
-                <div class="plan-speed">35 Mbps</div>
-                <div class="plan-price">₱700 <small>/ buwan</small></div>
-                <ul class="plan-features">
-                    <li>✔ Unlimited Fiber Connection</li>
-                    <li>✔ Walang Data Cap / Throttle</li>
-                    <li>✔ Perfect para sa Social Media & Browsing</li>
-                    <li>✔ Fast Installation Service</li>
-                </ul>
-                <a href="https://www.facebook.com/Nettechinternet/" target="_blank" class="btn btn-primary" style="width:100%;">Inquire Now</a>
+                <div>
+                    <div class="plan-name">BRONZE PLAN</div>
+                    <div class="plan-speed">35 <span>Mbps</span></div>
+                    <div class="plan-price">₱700 <small>/ buwan</small></div>
+                    <ul class="plan-features">
+                        <li>✔ Unlimited Fiber Connection</li>
+                        <li>✔ Walang Data Capping</li>
+                        <li>✔ Ideal for Browsing & Social Media</li>
+                        <li>✔ Mabilis na Installation</li>
+                    </ul>
+                </div>
+                <a href="https://www.facebook.com/Nettechinternet/" target="_blank" class="btn btn-primary" style="width:100%;">Mag-Apply Ngayon</a>
             </div>
 
             <div class="plan-card popular">
-                <div class="plan-name">SILVER PLAN</div>
-                <div class="plan-speed">75 Mbps</div>
-                <div class="plan-price">₱999 <small>/ buwan</small></div>
-                <ul class="plan-features">
-                    <li>✔ Unlimited Fiber Connection</li>
-                    <li>✔ Walang Data Cap / Throttle</li>
-                    <li>✔ Ideal para sa Online Class & Work From Home</li>
-                    <li>✔ HD Video Streaming sa Maraming Devices</li>
-                </ul>
-                <a href="https://www.facebook.com/Nettechinternet/" target="_blank" class="btn btn-primary" style="width:100%; background-color:#134074; color:#fff;">Inquire Now</a>
+                <div class="popular-badge">MOST POPULAR</div>
+                <div>
+                    <div class="plan-name">SILVER PLAN</div>
+                    <div class="plan-speed">75 <span>Mbps</span></div>
+                    <div class="plan-price">₱999 <small>/ buwan</small></div>
+                    <ul class="plan-features">
+                        <li>✔ Unlimited Fiber Connection</li>
+                        <li>✔ Walang Data Capping</li>
+                        <li>✔ Perfect for WFH & Online Class</li>
+                        <li>✔ HD Video Streaming sa Maraming Devices</li>
+                    </ul>
+                </div>
+                <a href="https://www.facebook.com/Nettechinternet/" target="_blank" class="btn btn-primary" style="width:100%;">Mag-Apply Ngayon</a>
             </div>
 
-            <div class="plan-card gold">
-                <div class="plan-name">GOLD PLAN</div>
-                <div class="plan-speed">100 Mbps</div>
-                <div class="plan-price">₱1,299 <small>/ buwan</small></div>
-                <ul class="plan-features">
-                    <li>✔ Unlimited Fiber Connection</li>
-                    <li>✔ Walang Data Cap / Throttle</li>
-                    <li>✔ High-Speed para sa Heavy Gaming & 4K Streaming</li>
-                    <li>✔ Best for Business & Multi-Device Homes</li>
-                </ul>
-                <a href="https://www.facebook.com/Nettechinternet/" target="_blank" class="btn btn-primary" style="width:100%; background-color:#d4a373; color:#fff;">Inquire Now</a>
+            <div class="plan-card">
+                <div>
+                    <div class="plan-name">GOLD PLAN</div>
+                    <div class="plan-speed">100 <span>Mbps</span></div>
+                    <div class="plan-price">₱1,299 <small>/ buwan</small></div>
+                    <ul class="plan-features">
+                        <li>✔ Unlimited Fiber Connection</li>
+                        <li>✔ Walang Data Capping</li>
+                        <li>✔ High-Speed for Gaming & 4K Streaming</li>
+                        <li>✔ Best for Business & Large Households</li>
+                    </ul>
+                </div>
+                <a href="https://www.facebook.com/Nettechinternet/" target="_blank" class="btn btn-primary" style="width:100%;">Mag-Apply Ngayon</a>
             </div>
 
         </div>
     </section>
 
     <section class="contact-section" id="contact">
-        <h2 class="section-title" style="color: #fff;">Mag-Inquire at Mag-Pakabit Na!</h2>
-        <p>Mabilis na pagtugon sa inyong mga katanungan. Makipag-ugnayan sa amin sa alinman sa mga sumusunod:</p>
+        <h2 class="section-title" style="color: #ffffff;">Mag-Inquire o Mag-Pakabit Na!</h2>
+        <p style="color: #94a3b8;">Makipag-ugnayan sa amin para ma-check agad kung serviceable ang inyong lugar.</p>
 
         <div class="contact-cards">
             <div class="contact-card">
-                <h3>📱 Mobile / Hotline</h3>
+                <h3>📱 Phone / SMS</h3>
                 <p><a href="tel:09385828561">0938 582 8561</a></p>
-                <small style="color:#ccc;">Tumawag o mag-text para sa mabilis na pag-inquire</small>
             </div>
 
             <div class="contact-card">
                 <h3>💬 Official FB Page</h3>
-                <p><a href="https://www.facebook.com/Nettechinternet/" target="_blank">Nettech Internet</a></p>
-                <small style="color:#ccc;">Mag-message sa FB Messenger</small>
+                <p><a href="https://www.facebook.com/Nettechinternet/" target="_blank">facebook.com/Nettechinternet</a></p>
             </div>
 
             <div class="contact-card">
-                <h3>✉️ Email Support</h3>
+                <h3>✉️ Email Address</h3>
                 <p><a href="mailto:nettechfiber@gmail.com">nettechfiber@gmail.com</a></p>
-                <small style="color:#ccc;">Mag-email para sa opisyal na usapin</small>
             </div>
         </div>
     </section>
 
     <footer>
-        <p>&copy; 2026 Nettech Fiber Internet Installation Services. All Rights Reserved.</p>
+        <p>&copy; 2026 Nettech Fiber Internet Services. All Rights Reserved.</p>
     </footer>
 
 </body>
